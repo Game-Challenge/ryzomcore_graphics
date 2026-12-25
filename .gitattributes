@@ -13,3 +13,8 @@
 *.cfg linguist-language=C linguist-vendored
 *.ttf filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
+
+"/landscape/ligo/desert/zonebitmaps/_UNUSED_.TGA" filter=lfs diff=lfs merge=lfs -text
+"/landscape/ligo/jungle/zonebitmaps/_UNUSED_.TGA" filter=lfs diff=lfs merge=lfs -text
+"/landscape/ligo/lacustre/zonebitmaps/_UNUSED_.TGA" filter=lfs diff=lfs merge=lfs -text
+"/landscape/ligo/primes_racines/zonebitmaps/_UNUSED_.TGA" filter=lfs diff=lfs merge=lfs -text
